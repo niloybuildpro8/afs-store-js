@@ -1,0 +1,34 @@
+{
+  "name": "afs-store-js",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@paypal/react-paypal-js": "^8.9.2",
+    "@react-google-maps/api": "^2.20.8",
+    "@tanstack/react-query": "^5.90.12",
+    "flag-icons": "^7.5.0",
+    "lucide-react": "^0.562.0",
+    "moment": "^2.30.1",
+    "next": "16.1.0",
+    "next-intl": "^4.6.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-hook-form": "^7.69.0",
+    "react-range-slider-input": "^3.3.2",
+    "swiper": "^12.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.0",
+    "tailwindcss": "^4"
+  }
+}
